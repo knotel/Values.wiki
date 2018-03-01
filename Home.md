@@ -1,6 +1,6 @@
 This is a collaborative set of pages about Knotel, its Values, its Values Resume, its Workplace Culture and Initiatives.
 
-Knotel Values - how we work (or try to work)
+[Knotel Values](https://github.com/knotel/Values/wiki/Knotel's-Values) - how we work (or try to work)
 
 Knotel Values Resume - the stuff we have done
 
