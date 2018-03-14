@@ -7,19 +7,29 @@ We invite a prominent woman CEO monthly to speak to our women. Past speakers hav
 If you are a Knotel outsider and would like to be included in this series, please email amol@knotel.com
 
 Here are some of the events we are doing in 2018 first quarter:
+
 Jan 8th - WLC Happy Hour
 Topic: Getting to know the WLC. Ice breakers galore.
+
 Jan 11th - Knotel Female Leaders Lunch @ HQ - Shoptiques
 Topic: it's hard enough to scale a company as a female founder; how do you get through it when times are tough?
+
 Jan 12th - Ladies Get Paid Coffee @HQ - 8:30-10:30
 We will host LGP's next coffee meetup at HQ
+
 Jan 25th - Presentation from Tami Reiss - location TBD
 Topic: Just Not Sorry - open to Members
+
 Feb 12th - WLC Happy Hour
 Topic: Networking as a WGM
+
 Feb 15th - Knotel Female Leaders Lunch @ HQ - Alexia Brue, CEO of Well + Good
+
 March 12th - WLC Happy Hour @HQ
 Topic: In the News: Discussion of WGM related news in tech
+
 March 13th, Women CFOs dinner at Knotel - hosted by Amol, Clare Macgoey
+
 March 15th - Knotel Female Leaders Lunch @ HQ - Kathryn Minshew, Co-Founder of TheMuse (Job/work related focus)
+
 March 28th - Female Leaders Panel - Dana Kanze gives talk and hosts panel w/ Claire Wasserman (Ladies Get Paid), Vanessa Liu (TriggerMedia) and Anu Duggal (Female Founders Fund).
