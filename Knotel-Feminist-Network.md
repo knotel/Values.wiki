@@ -1,8 +1,8 @@
-Knotel's top management along with the companies leading women from around the company have several series for small-group and large-group conversations around making women successful at Knotel and in tech generally.
+The Knotel Feminist Network (KFN) is Knotel's first (but not last) affinity group. The KFN seeks to promote professional growth through networking and educational events driven by the interests of women and gender minorities at Knotel. We aim to positively impact Knotel’s culture by sharing insights and feeding our recommendations back to the Company. Past programming includes a fireside chat with Fran Hauser to debunk “The Myth of the Nice Girl”, a monthly Female Leaders Series with female founders, and skills training on financial literacy and the art of negotiating.
 
-Several times per year we host dinners of women leaders who are at the top of their field from Venture Capital to Corporate Boards to Engineering, along with male supporters. Sometimes we generate opinion pieces. 
+In addition, several times per year we host dinners of women leaders who are at the top of their field from Venture Capital to Corporate Boards to Engineering, along with supporters. Sometimes we generate opinion pieces. 
 
-We invite a prominent woman CEO monthly to speak to our women. Past speakers have included Olga, Maren Kate Donovan from Zirtual, Galyn Bernard and Christina Carbonell of Primary.com, Olga Vidisheva from Shoptiques, Vanessa Liu of SAP/McKinsey/Trigger Media, and Linda Fayne Levinson of McKinsey/CVC/Upfront/Hertz/other boards.
+We invite a prominent woman CEO monthly to speak to our team. Past speakers have included Olga, Maren Kate Donovan from Zirtual, Galyn Bernard and Christina Carbonell of Primary.com, Olga Vidisheva from Shoptiques, Vanessa Liu of SAP/McKinsey/Trigger Media, and Linda Fayne Levinson of McKinsey/CVC/Upfront/Hertz/other boards.
 
 If you are a Knotel outsider and would like to be included in this series, please email amol@knotel.com
 
