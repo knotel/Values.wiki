@@ -2,7 +2,7 @@ The Knotel Feminist Network (KFN) is Knotel's first (but not last) affinity grou
 
 In addition, several times per year we host dinners of women leaders who are at the top of their field from Venture Capital to Corporate Boards to Engineering, along with supporters. Sometimes we generate opinion pieces. 
 
-We invite a prominent woman CEO monthly to speak to our team. Past speakers have included Olga, Maren Kate Donovan from Zirtual, Galyn Bernard and Christina Carbonell of Primary.com, Olga Vidisheva from Shoptiques, Vanessa Liu of SAP/McKinsey/Trigger Media, and Linda Fayne Levinson of McKinsey/CVC/Upfront/Hertz/other boards.
+We invite a prominent woman CEO monthly to speak to our team. Past speakers have included Maren Kate Donovan from Zirtual, Galyn Bernard and Christina Carbonell of Primary.com, Olga Vidisheva from Shoptiques, Vanessa Liu of SAP/McKinsey/Trigger Media, and Linda Fayne Levinson of McKinsey/CVC/Upfront/Hertz/other boards.
 
 If you are a Knotel outsider and would like to be included in this series, please email amol@knotel.com
 
