@@ -8,26 +8,26 @@ If you are a Knotel outsider and would like to be included in this series, pleas
 
 Here are some of the events we've done and are doing in the first half of 2018:
 
-Jan 8th - KFN Happy Hour - Getting to know the KFN. Ice breakers galore.
+**Jan 8th -** KFN Happy Hour - Getting to know the KFN. Ice breakers galore.
 
-Jan 11th - Knotel Female Leaders Lunch w/ Olga Vidisheva, Founder & CEO of Shoptiques: it's hard enough to scale a company as a female founder; how do you get through it when times are tough?
+**Jan 11th -** Knotel Female Leaders Lunch w/ Olga Vidisheva, Founder & CEO of Shoptiques: it's hard enough to scale a company as a female founder; how do you get through it when times are tough?
 
-Jan 12th - Ladies Get Coffee in partnership w/ Ladies Get Paid - a Friday morning networking meetup at HQ for staff, members, and guests
+**Jan 12th -** Ladies Get Coffee in partnership w/ Ladies Get Paid - a Friday morning networking meetup at HQ for staff, members, and guests
 
-Jan 18th - 2018 Women's March Poster Making @ Knotel HQ
+**Jan 18th -** 2018 Women's March Poster Making @ Knotel HQ
 
-Feb 5th - Knotel Female Leaders Lunch w/ Laure Lee, EVP, Content, Strategy, & Operations at NBCUniversal Media
+**Feb 5th -** Knotel Female Leaders Lunch w/ Laure Lee, EVP, Content, Strategy, & Operations at NBCUniversal Media
 
-Feb 28th - KFN Happy Hour - Let's talk professional development. We'll share roadblocks that we have encountered and/or overcome, and discuss ways to support each other in the workplace.
+**Feb 28th -** KFN Happy Hour - Let's talk professional development. We'll share roadblocks that we have encountered and/or overcome, and discuss ways to support each other in the workplace.
 
-March 13th - Women CFOs Dinner at Knotel - Including a discussion of how enterprises can engage and empower women in Financial Leadership. Conversation hosted by Clare MacGoey, CFO/advisor for venture backed companies, Betsy Cohen, President of Teneo Ventures, and Amol Sarva, Founder & CEO of Knotel.
+**March 13th -** Women CFOs Dinner at Knotel - Including a discussion of how enterprises can engage and empower women in Financial Leadership. Conversation hosted by Clare MacGoey, CFO/advisor for venture backed companies, Betsy Cohen, President of Teneo Ventures, and Amol Sarva, Founder & CEO of Knotel.
 
-March 20th - THE MYTH OF THE NICE GIRL: Achieving a Career You Love Without Becoming a Person You Hate - Author, Fran Hauser, long-time media executive, startup investor and celebrated champion of women and girls, in discussion with Vanessa Liu, VP at SAP.io Foundry
+**March 20th -** THE MYTH OF THE NICE GIRL: Achieving a Career You Love Without Becoming a Person You Hate - Author, Fran Hauser, long-time media executive, startup investor and celebrated champion of women and girls, in discussion with Vanessa Liu, VP at SAP.io Foundry
 
-April 25th: Knotel Female Leaders Lunch w/ Yin Lin, co-founder of SheWorx, collective for female entrepreneurs
+**April 25th -** Knotel Female Leaders Lunch w/ Yin Lin, co-founder of SheWorx, collective for female entrepreneurs
 
-May 1st - Financial Literacy event with mother-daughter pairing, Cindy and Morgan Newman of Morgan Stanley at 551 5th Ave
+**May 1st -** Financial Literacy event with mother-daughter pairing, Cindy and Morgan Newman of Morgan Stanley at 551 5th Ave
 
-June 1st - Knotel Female Leaders Lunch w/ Grace Kim, former fashion executive and consultant to female entrepreneurs
+**June 1st -** Knotel Female Leaders Lunch w/ Grace Kim, former fashion executive and consultant to female entrepreneurs
 
 
