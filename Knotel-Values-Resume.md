@@ -25,9 +25,10 @@ Knotel has partnered with [Epic Foundation](https://epic.foundation/) to roll ou
  
 And there’s some stuff that is important to us as a progressive company with a voice. That includes making our voices heard in support of [transgender rights](https://techcrunch.com/2017/03/02/amicus-brief-gavin-grimm-apple-ibm-microsoft/), chartering a bus for the [Women's March](https://twitter.com/knotel/status/828709805967679489) in DC (and having a group of Knotellers march in NYC), or regularly hosting a [Committee](http://www.committee.to/) that brought together progressive groups focused on civil liberties, immigration policy and environmental rights. 
  
-And doing good is part and parcel of our business. We welcome small teams to our Cofounders program. If they are doing good things they can work at Knotel for free or reduced rates. More info here.
- 
- 
+In 2018, The Human Rights Campaign filed a “friend of the court” brief signed by Knotel and 59 major U.S. companies supporting transgender student Gavin Grimm in G.G. v. Gloucester County School Board in the Fourth Circuit Court of Appeals. Grimm, a transgender boy, filed suit against the school board alleging it violated Title IX of the Education Amendments of 1972 by denying him use of the boy’s restroom. In 2019, Knotel also participated in the amicus brief in the School Board of St. Johns County, Florida v. Drew Adams to support transgender rights and LGBTQ inclusion. 
+
+To support programs that help refugee populations, Knotel hosted a special dinner, conversation, and silent auction as we celebrated our ‘Don’t Look Away’ value and support the International Refugee Assistance Project in its crucial legal advocacy work to alleviate the global refugee crisis. Attendees took their palate on a trip around the world with catering from [Eat Offbeat](www.eatoffbeat.com). Attendees bid to win one of our excellent auction prizes, generously donated by Knotel members. 
+
 ### **Culture, Diversity and Inclusion**
  
 Our Culture, Diversity and Inclusion efforts are led by the Knotel Culture Committee, which consists of Knotellers from all teams and ranks. The KCC, along with our PeopleOps team, roles out initiatives and programming focused on diverse and inclusive hiring, learning and development, internal policies, affinity groups and event series (among many other things). Some highlights:
@@ -39,9 +40,16 @@ Our Culture, Diversity and Inclusion efforts are led by the Knotel Culture Commi
 * We have crafted progressive parental and family/medical leave policies with extensive and ongoing third party and internal input. These policies will grow and develop with our business.
 * We developed and stand by proactive [event and internal conduct policies](https://knotel.com/event-conduct-policy/) that are truly zero tolerance in nature for the benefit of Knotel employees and the larger community we serve.
  
-The Knotel Feminist Network (KFN) is our first - but certainly not last - affinity group. The KFN seeks to promote professional growth through networking and educational events driven by the interests of women and gender minorities at Knotel. KFN aims to positively impact Knotel’s culture by sharing insights and feeding recommendations back to the Company. Past programming includes a fireside chat with Fran Hauser to debunk “The Myth of the Nice Girl”, a monthly Female Leaders Series with female founders, and skills training on financial literacy and the art of negotiating.
- 
 We’ve also signed onto the [Founders for Change](https://www.foundersforchange.org/), [Tech Inclusion](http://tech-inclusion.org/) and [#PrideInside](http://www.executivepride.org/take-the-pledge/) pledges (each at the initial suggestion of Knotel employees), and will be holding ourselves accountable around corresponding Diversity and Inclusion goals. 
- 
- 
 
+In late fall 2018, Knotel hosted a private screening for all employees, 'An Evening with RBG' - to pay tribute to one of the greats, Ruth Bader Ginsburg. 'Notorious RBG' has embodied a value that is dear to our hearts throughout her storied legal career  — “Don’t Look Away.” Over a 110 employees attended the event and joined in on a discussion held by Vincent Levy, Partner at Holwell Shuster & Goldberg LLP and law clerk to Justice Ginsburg for the 2009-2010 Supreme Court term and historian and documentary film producer, Natalie Nudell.
+
+**Affinity Groups**
+
+Knotel's novel approach with affinity groups challenges all employees to be drivers of company culture.
+
+The Knotel Feminist Network (KFN) is our first - but certainly not last - affinity group. The KFN seeks to promote professional growth through networking and educational events driven by the interests of women and gender minorities at Knotel. KFN aims to positively impact Knotel’s culture by sharing insights and feeding recommendations back to the Company. Past programming includes a fireside chat with Fran Hauser to debunk “The Myth of the Nice Girl”, a monthly Female Leaders Series with female founders, and skills training on financial literacy and the art of negotiating.
+
+Black Excellence is our most recent affinity group. On February 15, 2019, Black Excellence at Knotel hosted our 1st annual Black History Month event called [In The Know](http://events.knotel.com/intheknow). The event explored themes that promote diversity, experience, background, and culture as vital cultural drivers of industry leading organizations. Panelists and speakers from across the country created an open forum to challenge the current status quo of inclusion, acceptance, and diverse backgrounds. 
+
+Recently, our Asian Pacific American affinity group recently celebrated Lunar New Year with a celebration that included the traditional red envelopes and a dragon dance to bring positive energy into our new HQ. 
