@@ -33,7 +33,7 @@ On November 6, 2018, Knotel joined dozens of other companies, including Patagoni
 
 ### **Culture, Diversity and Inclusion**
  
-Our Culture, Diversity and Inclusion efforts are led by the Knotel Culture Committee, which consists of Knotellers from all teams and ranks. The KCC, along with our PeopleOps team, roles out initiatives and programming focused on diverse and inclusive hiring, learning and development, internal policies, affinity groups and event series (among many other things). Some highlights:
+Our Culture, Diversity and Inclusion efforts are led by the Knotel Culture Committee (KCC), which consists of Knotellers from all teams and ranks. The KCC rolls out initiatives and programming focused on diverse and inclusive hiring, learning and development, internal policies, affinity groups and event series (among many other things). Some highlights:
  
 * Our teams (and, soon, customers) are provided comprehensive negotiation, harassment, financial literacy and bias trainings to provide tools and capabilities that align with our core values. Managers are separately provided unconscious bias training with a focus on inclusive hiring.
 * Our CEO, Amol Sarva, leads an annual Startup School for Knotel employees and members of the larger NYC tech community
