@@ -45,10 +45,9 @@ Civic engagement is incredibly important to us and we make our voices heard, lou
 
 ### **Culture, Diversity and Inclusion**
  
-Our Culture, Diversity and Inclusion efforts are led by the Knotel Culture Committee (KCC), which consists of Knotellers from all teams and ranks. The KCC rolls out initiatives and programming focused on diverse and inclusive hiring, learning and development, internal policies, affinity groups and event series (among many other things). Some highlights:
+Our Culture, Diversity and Inclusion efforts are led by our People Operations team with broad input from employees across all teams and ranks. We roll out initiatives and programming focused on diverse and inclusive hiring, learning and development, internal policies, affinity groups and event series (among many other things). Some highlights:
  
 * Our teams (and, soon, customers) are provided comprehensive negotiation, harassment, financial literacy and bias trainings to provide tools and capabilities that align with our core values. Managers are separately provided unconscious bias training with a focus on inclusive hiring.
-* Our CEO, Amol Sarva, leads an annual Startup School for Knotel employees and members of the larger NYC tech community
 * We optimize job descriptions through engagement of [Textio](https://textio.com/)
 * We are an active member of [Diversity Advocates](http://diversityadvocates.com/about-us/) and also work with [DEI Collective](http://www.alleywatch.com/2018/04/women-in-nyc-tech-kellie-wagner-of-dei-collective/) on creating a more diverse, equitable and inclusive culture at Knotel.
 * We have crafted progressive parental and family/medical leave policies with extensive and ongoing third party and internal input. These policies will grow and develop with our business.
