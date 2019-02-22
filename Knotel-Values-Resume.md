@@ -39,6 +39,9 @@ Equal treatment of women and men is not just the right thing to do - it is also 
 
 In 2019, Knotel also participated in the amicus brief in the School Board of St. Johns County, Florida v. Drew Adams to support transgender rights and LGBTQ inclusion. 
 
+Knotel is committed to supporting high-school students in our community with specific tools needed to prepare them for post-secondary education in all marketing, finance, legal, and design-based careers. To support this initiative, we created an internship program with the [School of the Future](https://www.sof.edu/) to take a few students each semester for immersive work-experience programs with various teams at Knotel. 
+
+
 **2018 Mid-term Elections**
 
 Civic engagement is incredibly important to us and we make our voices heard, loud and proud. On November 6, 2018, Knotel joined dozens of other companies, including Patagonia, Lyft and Paypal to support [Time to Vote](https://www.maketimetovote.org/participants), a campaign committed to driving voter participation through programs like paid time off, a “no meetings” workday and resources for mail-in ballots and early voting. On mid-term election day, Knotel employees were offered a “Flexible Day,” where they could work from wherever was most convenient to them for voting: in the office, from home--or their own get out the vote initiative. To bring advocacy closer to home, Knotel hosted a Q&A with Suraj Patel, a candidate for NY-12 in the Democratic primaries who garnered 42% of the vote against a 25-year incumbent, and General Counsel Amit Khanna. The two discussed the importance of voting, challenges (particularly in NYC), and spoke with poll workers about the importance of volunteering on election day. 
