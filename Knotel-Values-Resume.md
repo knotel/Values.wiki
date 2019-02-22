@@ -39,7 +39,7 @@ Equal treatment of women and men is not just the right thing to do - it is also 
 
 In 2019, Knotel also participated in the amicus brief in the School Board of St. Johns County, Florida v. Drew Adams to support transgender rights and LGBTQ inclusion. 
 
-Knotel is committed to supporting high-school students in our community with specific tools needed to prepare them for post-secondary education in all marketing, finance, legal, and design-based careers. To support this initiative, we created an internship program with the [School of the Future](https://www.sof.edu/) to take a few students each semester for immersive work-experience programs with various teams at Knotel. 
+Knotel is committed to providing high-school students in our community with specific tools needed to prepare them for post-secondary education in marketing, finance, legal, and design-based careers. To support this initiative, we created an internship program with the [School of the Future](https://www.sof.edu/) to take a few students each semester for immersive work-experience programs with various teams at Knotel. 
 
 
 **2018 Mid-term Elections**
