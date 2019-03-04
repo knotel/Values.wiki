@@ -48,7 +48,7 @@ Civic engagement is incredibly important to us and we make our voices heard, lou
 
 ### **Culture, Diversity and Inclusion**
  
-Our Culture, Diversity and Inclusion efforts are led by our People Operations team with broad input from employees across all teams and ranks. We roll out initiatives and programming focused on diverse and inclusive hiring, learning and development, internal policies, affinity groups and event series (among many other things). Some highlights:
+Our Culture, Diversity and Inclusion efforts are led by our People Operations team with broad input from employees across all teams and ranks. We roll out initiatives and programming focused on diverse and inclusive hiring, learning and development, internal policies, employee resource groups, affinity groups, and event series (among many other things). Some highlights:
  
 * Our teams (and, soon, customers) are provided comprehensive negotiation, harassment, financial literacy and bias trainings to provide tools and capabilities that align with our core values. Managers are separately provided unconscious bias training with a focus on inclusive hiring.
 * We optimize job descriptions through engagement of [Textio](https://textio.com/)
@@ -60,12 +60,16 @@ We’ve also signed onto the [Founders for Change](https://www.foundersforchange
 
 In late fall 2018, Knotel hosted a private screening for all employees, 'An Evening with RBG' - to pay tribute to one of the greats, Ruth Bader Ginsburg. 'Notorious RBG' has embodied a value that is dear to our hearts throughout her storied legal career  — “Don’t Look Away.” Over a 110 employees attended the event and joined in on a discussion held by Vincent Levy, Partner at Holwell Shuster & Goldberg LLP and law clerk to Justice Ginsburg for the 2009-2010 Supreme Court term and historian and documentary film producer, Natalie Nudell.
 
+**Employee Resource Groups**
+
+Employee Resource Groups (ERGs) are an important part of Knotel and crucial to our diversity and inclusion strategy. With mentoring and support provided directly by our senior leadership, Knotel's Affinity Groups have grown into established ERGs.
+
+The Knotel Feminist Network (KFN) is our first - but certainly not last - ERG. The KFN seeks to promote professional growth through networking and educational events driven by the interests of women and gender minorities at Knotel. KFN aims to positively impact Knotel’s culture by sharing insights and feeding recommendations back to the Company. Past programming includes a fireside chat with Fran Hauser to debunk “The Myth of the Nice Girl”, a monthly Female Leaders Series with female founders, and skills training on financial literacy and the art of negotiating.
+
+Black Excellence is our most recent ERG. On February 15, 2019, Black Excellence at Knotel hosted our 1st annual Black History Month event called [In The Know](http://events.knotel.com/intheknow). The event explored themes that promote diversity, experience, background, and culture as vital cultural drivers of industry leading organizations. Panelists and speakers from across the country created an open forum to challenge the current status quo of inclusion, acceptance, and diverse backgrounds. 
+
+Recently, our Asian Pacific American ERG celebrated Lunar New Year with an event that included traditional red envelopes and a dragon dance to bring positive energy into our new HQ. 
+
 **Affinity Groups**
 
-Knotel's novel approach with affinity groups challenges all employees to be drivers of company culture.
-
-The Knotel Feminist Network (KFN) is our first - but certainly not last - affinity group. The KFN seeks to promote professional growth through networking and educational events driven by the interests of women and gender minorities at Knotel. KFN aims to positively impact Knotel’s culture by sharing insights and feeding recommendations back to the Company. Past programming includes a fireside chat with Fran Hauser to debunk “The Myth of the Nice Girl”, a monthly Female Leaders Series with female founders, and skills training on financial literacy and the art of negotiating.
-
-Black Excellence is our most recent affinity group. On February 15, 2019, Black Excellence at Knotel hosted our 1st annual Black History Month event called [In The Know](http://events.knotel.com/intheknow). The event explored themes that promote diversity, experience, background, and culture as vital cultural drivers of industry leading organizations. Panelists and speakers from across the country created an open forum to challenge the current status quo of inclusion, acceptance, and diverse backgrounds. 
-
-Recently, our Asian Pacific American affinity group celebrated Lunar New Year with an event that included traditional red envelopes and a dragon dance to bring positive energy into our new HQ. 
+Knotel's novel approach with affinity groups challenges all employees to be drivers of company culture. Affinity groups at Knotel come together quarterly/monthly/weekly to plan activities that engage employees globally. Some key Affinity Groups at Knotel include: Cook By Knotel, Knotel Book Club, Knotel Designers, Meditation, Hackathon, Gamer Group, Talkin Snack, and more.
