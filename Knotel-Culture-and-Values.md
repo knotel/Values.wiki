@@ -6,6 +6,6 @@ This is a collaborative set of pages about Knotel, its Values, its Values Resume
 
 [Knotel Feminist Network](https://github.com/knotel/Values/wiki/Knotel-Feminist-Network) - we are trying to change the ratio and environment for women and gender minorities in tech. Here are some programs we have been pushing.
 
-
+[Knotel Diversity Progress](https://github.com/knotel/Values/wiki/Knotel-Diversity-Progress) - where were are in terms of diversity and inclusion and how we track our progress.
 
 
