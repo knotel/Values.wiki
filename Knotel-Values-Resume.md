@@ -55,7 +55,7 @@ Our Culture, Diversity and Inclusion efforts are led by our People Operations te
 * We are an active member of [Diversity Advocates](http://diversityadvocates.com/about-us/) and also work with [DEI Collective](http://www.alleywatch.com/2018/04/women-in-nyc-tech-kellie-wagner-of-dei-collective/) on creating a more diverse, equitable and inclusive culture at Knotel.
 * We have crafted progressive parental and family/medical leave policies with extensive and ongoing third party and internal input. These policies will grow and develop with our business.
 * We developed and stand by proactive [event and internal conduct policies](https://knotel.com/event-conduct-policy/) that are truly zero tolerance in nature for the benefit of Knotel employees and the larger community we serve.
-* Tracking our diversity progress is important to us too. We are holding ourselves accountable to publishing results at a regular cadence. [https://github.com/knotel/Values/wiki/Knotel-Diversity-Progress](See where are now.). 
+* Tracking our diversity progress is important to us too. We are holding ourselves accountable to publishing results at a regular cadence. [See where are now.](https://github.com/knotel/Values/wiki/Knotel-Diversity-Progress). 
  
 We’ve also signed onto the [Founders for Change](https://www.foundersforchange.org/), [Tech Inclusion](http://tech-inclusion.org/) and [#PrideInside](http://www.executivepride.org/take-the-pledge/) pledges (each at the initial suggestion of Knotel employees), and will be holding ourselves accountable around corresponding Diversity and Inclusion goals. 
 
