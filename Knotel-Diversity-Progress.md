@@ -4,11 +4,11 @@ At Knotel, Diversity, Equity, and Inclusion are more than just checkboxes to us.
 
 **Knotable Progress:**
 
-* 55% Female people managers vs. 45% Male in 2019
+* 55% Female people managers vs. 45% Male in 2019.
 
-* 45% Female director and above vs. 55% Male in 2019
+* 45% Female director and above vs. 55% Male in 2019.
 
-* VP+ employees are made up of 50% Asian, 35% White, 7.5% Asian, and 7.5% African American ethnicities in 2019
+* VP+ employees are made up of 50% Asian, 35% White, 7.5% Asian, and 7.5% African American ethnicities in 2019.
 
 * Knotel retained 57% of its Female population compared to 67% Male in 2018.
 
