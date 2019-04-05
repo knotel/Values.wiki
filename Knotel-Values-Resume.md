@@ -41,6 +41,8 @@ In 2019, Knotel also participated in the amicus brief in the School Board of St.
 
 Knotel is committed to providing high-school students in our community with specific tools needed to prepare them for post-secondary education in marketing, finance, legal, and design-based careers. To support this initiative, we created an internship program with the [School of the Future](https://www.sof.edu/) to take a few students each semester for immersive work-experience programs with various teams at Knotel. 
 
+In early 2019, Knotel lent its name to a series of Amicus briefs and statement of support for causes that align with our values. Knotel submitted an amicus brief to the United States Supreme Court in support of New York’s challenge to the inclusion of a citizenship question into the 2020 Census. Additionally, in response to the current Administration’s budget recommending the total elimination of the Legal Services Corporation (LSC), Knotel signed and circulated a letter from General Counsel opposing this recommendation and requesting increased funding for LSC.
+
 
 **2018 Mid-term Elections**
 
