@@ -65,16 +65,16 @@ In late fall 2018, Knotel hosted a private screening for all employees, 'An Even
 
 **Employee Resource Groups**
 
-Employee Resource Groups (ERGs) are an important part of Knotel and crucial to our diversity and inclusion strategy. With mentoring and support provided directly by our senior leadership, Knotel's Affinity Groups have grown into four established ERGs. 
+Employee Resource Groups (ERGs) are an important part of Knotel and crucial to our diversity and inclusion strategy. With mentoring and support provided directly by our senior leadership, Knotel's Affinity Groups have grown into four established ERGs: Knotel Feminist Network, Black Excellence, AP+ (Asian Pacific Islanders @ Knotel), and Out@Knotel.
 
 The Knotel Feminist Network (KFN) is our first - but certainly not last - ERG. The KFN seeks to promote professional growth through networking and educational events driven by the interests of women and gender minorities at Knotel. KFN aims to positively impact Knotel’s culture by sharing insights and feeding recommendations back to the Company. Past programming includes a fireside chat with Fran Hauser to debunk “The Myth of the Nice Girl”, a monthly Female Leaders Series with female founders, and skills training on financial literacy and the art of negotiating.
 
 Black Excellence is our most recent ERG. On February 15, 2019, Black Excellence at Knotel hosted our 1st annual Black History Month event called [In The Know](http://events.knotel.com/intheknow). The event explored themes that promote diversity, experience, background, and culture as vital cultural drivers of industry leading organizations. Panelists and speakers from across the country created an open forum to challenge the current status quo of inclusion, acceptance, and diverse backgrounds. 
 
-Our Asian Pacific American ERG celebrated Lunar New Year with an event that included traditional red envelopes and a dragon dance to bring positive energy into our new HQ. 
+Our Asian Pacific American ERG celebrated an array of events through the summer of 2019. Lunar New Year was celebrated in early spring, followed by Holi - a celebration for the festival of colors, and Thai Songkran new year celebrations. 
 
 Out@Knotel is formed to empower and provide support for employees who self-identify as lesbian, gay, bisexual, transgender, queer, intersex, asexual/aromantic, nonbinary, or other labels outside of heteronormative gender & sexuality. In addition, it is committed to actively promote, support, and advocate diversity within the Knotel culture and work environment
 
 **Affinity Groups**
 
-Knotel's novel approach with affinity groups challenges all employees to be drivers of company culture. Affinity groups at Knotel come together quarterly/monthly/weekly to plan activities that engage employees globally. Some key Affinity Groups at Knotel include: Cook By Knotel, Knotel Book Club, Knotel Designers, Meditation, Hackathon, Gamer Group, Talkin Snack, and more.
+Knotel's novel approach with affinity groups challenges all employees to be drivers of company culture. Affinity groups at Knotel come together quarterly/monthly/weekly to plan activities that engage employees globally. Some key Affinity Groups at Knotel include: Yoga Club, Cook By Knotel, Knotel Book Club, Knotel Designers, Meditation, Hackathon, Gamer Group, Talkin Snack, and more.
