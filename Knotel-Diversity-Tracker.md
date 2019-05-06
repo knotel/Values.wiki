@@ -1,6 +1,6 @@
 At Knotel, Diversity, Equity, and Inclusion are more than just checkboxes to us. These factors are directly tied into our company culture and bottom line. Since March 2017, we’ve actively taken steps to address diversity within Knotel. See our progress roadmap below:
 
-![Our diversity progress](https://github.com/amitkhanna1/Images/blob/master/Diversity-Chart-APRIL-19.png?raw=true)
+![Our diversity progress](https://github.com/amitkhanna1/Images/blob/master/Diversity-Chart-MAY.png)
 
 **Knotable Progress:**
 
