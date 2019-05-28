@@ -4,7 +4,7 @@ At Knotel, Diversity, Equity, and Inclusion are more than just checkboxes to us.
 
 **Knotable Progress:**
 
-* 55% Female people managers vs. 45% Male in 2019.
+* 45% Female people managers vs. 55% Male in 2019.
 
 * 50% Female directors and above vs. 50% Male in 2019.
 
