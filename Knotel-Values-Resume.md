@@ -48,7 +48,7 @@ In early 2019, Knotel lent its name to a series of Amicus briefs and statement o
 
 Civic engagement is incredibly important to us and we make our voices heard, loud and proud. On November 6, 2018, Knotel joined dozens of other companies, including Patagonia, Lyft and Paypal to support [Time to Vote](https://www.maketimetovote.org/participants), a campaign committed to driving voter participation through programs like paid time off, a “no meetings” workday and resources for mail-in ballots and early voting. On mid-term election day, Knotel employees were offered a “Flexible Day,” where they could work from wherever was most convenient to them for voting: in the office, from home--or their own get out the vote initiative. To bring advocacy closer to home, Knotel hosted a Q&A with Suraj Patel, a candidate for NY-12 in the Democratic primaries who garnered 42% of the vote against a 25-year incumbent, and General Counsel Amit Khanna. The two discussed the importance of voting, challenges (particularly in NYC), and spoke with poll workers about the importance of volunteering on election day. 
 
-### **Culture, Diversity and Inclusion**
+### **Culture, Diversity, and Inclusion**
  
 Our Culture, Diversity and Inclusion efforts are led by our People Operations team with broad input from employees across all teams and ranks. We roll out initiatives and programming focused on diverse and inclusive hiring, learning and development, internal policies, employee resource groups, affinity groups, and event series (among many other things). Some highlights:
  
