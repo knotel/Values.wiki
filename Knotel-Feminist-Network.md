@@ -6,7 +6,7 @@ We invite a prominent woman CEO monthly to speak to our team. Past speakers have
 
 If you are a Knotel outsider and would like to be included in this series, please email amol@knotel.com
 
-Here are some of the events we've done and are doing in the first half of 2018:
+Here are some of the events we've done and are doing:
 
 **Jan 8th -** KFN Happy Hour - Getting to know the KFN. Ice breakers galore.
 
