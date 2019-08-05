@@ -63,6 +63,8 @@ We’ve also signed onto the [Founders for Change](https://www.foundersforchange
 
 In late fall 2018, Knotel hosted a private screening for all employees, 'An Evening with RBG' - to pay tribute to one of the greats, Ruth Bader Ginsburg. 'Notorious RBG' has embodied a value that is dear to our hearts throughout her storied legal career  — “Don’t Look Away.” Over a 110 employees attended the event and joined in on a discussion held by Vincent Levy, Partner at Holwell Shuster & Goldberg LLP and law clerk to Justice Ginsburg for the 2009-2010 Supreme Court term and historian and documentary film producer, Natalie Nudell.
 
+In July of 2019 Knotel hosted its first Bits & Panel discussion on diversity, equity, and inclusion in the workplace. The panelists included members of Knotel's leadership team and external change-makers who shared their perspectives on navigating identity and social dynamics in complex work environments.
+
 **Employee Resource Groups**
 
 Employee Resource Groups (ERGs) are an important part of Knotel and crucial to our diversity and inclusion strategy. With mentoring and support provided directly by our senior leadership, Knotel's Affinity Groups have grown into four established ERGs: Black Excellence, AP+ (Asian Pacific Islanders @ Knotel), Out@Knotel, and Knotel FemiNetwork.
