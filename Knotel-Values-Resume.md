@@ -41,7 +41,7 @@ Knotel is committed to providing high-school students in our community with spec
 
 In early 2019, Knotel lent its name to a series of Amicus briefs and statement of support for causes that align with our values. Knotel submitted an amicus brief to the United States Supreme Court in support of New York’s challenge to the inclusion of a citizenship question into the 2020 Census. Additionally, in response to the current Administration’s budget recommending the total elimination of the Legal Services Corporation (LSC), Knotel signed and circulated a letter from General Counsel opposing this recommendation and requesting increased funding for LSC. We’ll continue to support immigrants rights (including undocumented) through efforts like this, op-Ed’s, etc and look forward to engaging on issues like this internally. 
 
-In 2019, Knotel also participated in the amicus brief in the School Board of St. Johns County, Florida v. Drew Adams to support transgender rights and LGBTQ inclusion and worked with HRC to sign an Amicus Brief (https://www.hrc.org/blog/hrc-files-amicus-brief-with-major-companies-supporting-trans-students) along with other major companies supporting Transgender students in a critical case,
+In 2019, Knotel signed HRC's 'friend of the court' amicus brief (https://www.hrc.org/blog/hrc-files-amicus-brief-with-major-companies-supporting-trans-students) in the School Board of St. Johns County, Florida v. Drew Adams to support transgender rights and LGBTQ inclusion.
 
 **2018 Mid-term Elections**
 
