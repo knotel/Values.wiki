@@ -9,7 +9,9 @@
 
 **"Where is it Engraved..."** Question orthodoxy.
 
-**Share in the Victory Dance**
+**Share in the Victory Dance** No one summits alone. Leverage the best in others and offer the most in yourself.
+
+
 
 [Knotel's values page at Knotel.com](https://knotel.com/about-us/)
 
